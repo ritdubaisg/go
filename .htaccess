@@ -1,0 +1,3 @@
+# Let /go/ requests bypass Angular rewrites
+RewriteCond %{REQUEST_URI} ^/go/
+RewriteRule ^ - [L]
